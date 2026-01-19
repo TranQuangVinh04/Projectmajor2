@@ -1,1 +1,1 @@
-this is frontend project major 2
+this is backend project major 2
